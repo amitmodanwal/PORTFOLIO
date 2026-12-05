@@ -44,21 +44,20 @@ body{
     font-weight: bold;
     color: rgb(211, 241, 154);
 }
-.navbar .nav-link{
+.navbar .nav-links{
     list-style: none;
     display: flex;
     gap: 1.5rem;
-    
+    transition: transform var(--transition-speed) ease, opacity var(--transition-speed) ease;
 }
-.navbar .nav-link li a{
+.navbar .nav-links li a{
     color: var(--text-color);
     text-decoration: none;
     font-size: 1rem;
-    transition: color var(--transition-speed);
     transition: all 0.3s ease;
 }
 
-.navbar .nav-link li a:hover{
+.navbar .nav-links li a:hover{
     color: blueviolet;
 }
 /* Intro section styles */
@@ -92,27 +91,30 @@ body{
     font-size: 2rem;
     color: white;
 }
+.intro-subtitle{
+    margin-top: 0.75rem;
+    color: var(--footer-color);
+    font-size: 1.05rem;
+}
 .intro-image img{
     width: 250px;
     height: 250px;
     border-radius: 50%;
-    margin-right: 2rem;
+    margin-bottom: 1.5rem;
     border: 4px solid rgb(239, 239, 230);
-    position: sticky;
     object-fit: cover;
 }
 /* About section styles */
     .about-section,
-    #experience,
     #skills,
     #projects,
     #education,
+    #achievements,
     #contact{
     padding: 4rem 2rem;
     max-width: var(--max-width);
     margin: 0 auto;
     text-align: center;
-
 }
 /* Timeline styles */
 .timeline-section  {
@@ -181,6 +183,86 @@ body{
     transition: all 0.3s ease;
     cursor: pointer;
 }
+.skills-categories{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+.skill-group h3{
+    color: var(--accent-color);
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+}
+/* Projects & Achievements */
+.projects-grid,
+.achievements-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    text-align: left;
+}
+.project-card,
+.achievement-card{
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--form-border-radius);
+    padding: 1.5rem;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.project-card:hover,
+.achievement-card:hover{
+    transform: translateY(-4px);
+    border-color: var(--accent-color);
+}
+.project-card h3,
+.achievement-card h3{
+    color: var(--accent-color);
+    margin-bottom: 0.75rem;
+    font-size: 1.15rem;
+}
+.project-card p{
+    color: var(--footer-color);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+.project-links{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.project-links a{
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--form-border-radius);
+    transition: all 0.3s ease;
+}
+.project-links a:hover{
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #fff;
+}
+.project-tag{
+    font-size: 0.85rem;
+    padding: 0.3rem 0.75rem;
+    background-color: var(--form-bg);
+    border: 1px solid var(--border-color);
+    border-radius: var(--form-border-radius);
+    color: var(--text-color);
+}
+.achievement-card ul{
+    list-style: disc;
+    padding-left: 1.25rem;
+    color: var(--text-color);
+    font-size: 0.95rem;
+}
+.achievement-card li{
+    margin-bottom: 0.4rem;
+}
 .contact-section{
     padding: 4rem 2rem;
     text-align: center;
@@ -190,7 +272,7 @@ body{
 .contact-section h2{
     font-size: 1.8rem;
     margin-bottom: 1rem;
-    clear: var(--accent-color);
+    color: var(--accent-color);
 }
 .contact-subtitle{
     font-size: 1.2rem;

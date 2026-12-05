@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=, initial-scale=1.0" />
-    <title>portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amit Modanwal | Portfolio</title>
     <link rel="stylesheet" href="style.css" />
     <!-- google font -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,16 +16,16 @@
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
     <!-- typed js cdn -->
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-        <!-- font-awesome cdn -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-
+    <!-- font-awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
   </head>
   <body>
-    <!-- navbar section-->
-
+    <!-- navbar section -->
     <nav class="navbar">
-      <div class="logo">- - - WELCOME TO AMIT'S PORTFOLIO WEBSITE - - -</div>
+      <div class="logo">AMIT MODANWAL</div>
 
       <div class="hamburger" id="hamburger">
         <span></span>
@@ -33,12 +33,13 @@
         <span></span>
       </div>
 
-      <ul class="nav-link" id="navl-link">
+      <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skill">Skill</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#project">Project</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
 
@@ -47,207 +48,213 @@
       <div id="particles-js"></div>
       <div class="intro-content">
         <div class="intro-image">
-          <img src="amit.png" alt="profile image" />
+          <img src="amit.png" alt="Amit Modanwal profile image" />
         </div>
         <div class="intro-text">
           <h1><span id="typed"></span></h1>
+          <p class="intro-subtitle">B.Tech (CSEDS) &bull; Aspiring SDE &bull; Noida, Uttar Pradesh</p>
         </div>
       </div>
     </section>
 
     <!-- about section -->
     <section id="about" class="about-section">
-      <h1>About me</h1>
+      <h1>About Me</h1>
       <p>
-        I am a B.Tech Computer Science student at JSS Academy of Technical
-        Education, Noida with a strong interest in Software Development and Data
-        Analytics. I have completed my Web Development journey and currently
-        improving my problem-solving skills through Data Structures &
-        Algorithms. Along with development, I am also learning Data Analytics to
-        work with data, extract insights, and build intelligent solutions. My
-        long-term goal is to work with DRDO and contribute to advanced
-        technology and research-based projects for national development.
+        B.Tech CSEDS student with a strong foundation in C++ and Data Structures
+        &amp; Algorithms, currently building skills in Python backend development,
+        FastAPI, REST APIs, and PostgreSQL. Interested in software engineering,
+        problem-solving, and developing real-world applications.
       </p>
     </section>
 
-    <!-- experience section -->
-    <section class="timeline_section" id="experience">
-      <h1>Work Experience</h1>
-      <div class="timeline">
-        <div class="timeline_item">
-          <h2>Web Development Practice (Self Projects)</h2>
-          <span>2025-Present </span>
-          <p>
-            # ⁠Built responsive websites using HTML, CSS, JavaScript <br />
-            # ⁠Practiced frontend design and UI optimization <br />
-            ⁠ # ⁠Developed portfolio and mini projects
-          </p>
+    <!-- skills section -->
+    <section class="skills-section" id="skills">
+      <h2>SKILLS</h2>
+      <div class="skills-categories">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="skills-list">
+            <li>C</li>
+            <li>C++ (DSA)</li>
+            <li>Python</li>
+          </ul>
         </div>
-        <div class="timeline_item">
-          <h2>Data Structures & Algorithms Practice</h2>
-          <span>2025-Present </span>
-          <p>
-            # ⁠Solving problems on platforms like LeetCode <br />
-            # ⁠Strengthening problem-solving and logical thinking <br />
-            ⁠
-          </p>
+        <div class="skill-group">
+          <h3>Backend</h3>
+          <ul class="skills-list">
+            <li>Python</li>
+            <li>REST API</li>
+            <li>FastAPI</li>
+            <li>PostgreSQL</li>
+            <li>Web Development</li>
+          </ul>
         </div>
-        <div class="timeline_item">
-          <h2>Data Analytics Practice</h2>
-          <span>2025-Present </span>
-          <p>
-            # Learning data analysis using Excel and Python <br />
-            # Working with datasets to clean, analyze, and visualize data
-            <br />
-            # Creating basic charts, reports, and insights <br />
-            # Exploring libraries like Pandas and Matplotlib ⁠
-          </p>
+        <div class="skill-group">
+          <h3>Data Analytics</h3>
+          <ul class="skills-list">
+            <li>MS Excel</li>
+            <li>MySQL</li>
+            <li>Tableau</li>
+            <li>Python</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- skill section -->
-    <section class="skills-section" id="skills">
-      <h2>SKILLS</h2>
-      <ul class="skills-list">
-       <li>HTML5</li>
-       <li>CSS3</li>
-       <li>JAVASCRIPT</li>
-       <li>REACT.JS</li>
-       <li>C LANG</li>
-       <li>JAVA LANG</li>
-       <li>DSA(JAVA)</li>
-       <li>EXCEL</li>
-       <li>PYTHON</li>
-       <li>PANDAS</li>
-       <li>POWER BI</li>
-       <li>SQL</li>
-
-      </ul>
-    </section>
-
-    <!--   education section -->
+    <!-- education section -->
     <section class="education" id="education">
-        <h1>Education</h1>
-        <div class="timeline">
-     <div class="timeline_item">
-          <h2>B.Tech - Computer Science & Engineering
-            <br> (Data Science)  
-</h2>
-          <span>2025-2029 </span>
-          <p>
-         [ JSS Academy of Technical Education, Noida ]
-<br />
-            >> completed 1st Semester with 8.5 SGPA (1st Semester) <br>
-            and currently pursuing 2nd Semester .
-            <br />
-            
-
-          </p>
-
-               <div class="timeline_item">
-          <h2>12th - CBSE - Science (PCM).            
-</h2>
-          <span>  year - 2024 </span>
-          <p>
-         [ vardhman public school, Mirzapur ]
-<br />
-            >> completed with 85 % .
-            <br />
+      <h1>Education</h1>
+      <div class="timeline">
+        <div class="timeline_item">
+          <h2>B.Tech (CSEDS) &mdash; JSS Academy of Technical Education, Noida</h2>
+          <span>1st Year &bull; SGPA: 8.3</span>
         </div>
-                       <div class="timeline_item">
-          <h2>10th - CBSE - Science (PCM)
-</h2>
-          <span>  year - 2022 </span>
-          <p>
-         [ MTS public school , Mirzapur ]
-<br />
-            >> completed with 83 % .
-            <br />
+        <div class="timeline_item">
+          <h2>Class XII (CBSE)</h2>
+          <span>2024 &bull; 80.6%</span>
         </div>
-       </div>
-
-
+        <div class="timeline_item">
+          <h2>Class X (CBSE)</h2>
+          <span>2022 &bull; 80.4%</span>
+        </div>
+      </div>
     </section>
 
-    <!-- project section-->
-    <section class="project" id="project">
-     <section class="skills-section" id="skills">
+    <!-- projects section -->
+    <section class="projects-section" id="projects">
       <h2>PROJECTS</h2>
-      <ul class="skills-list">
-       <li>Chess</li>
-       <li>Instasnap</li>
-       <li>Wallpaper</li>
-       <li>My E-movie</li>
-       <li>Portfolio</li>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>DataLens AI &mdash; AI Data Analysis Platform</h3>
+          <p>AI-powered data analysis platform for exploring datasets and generating insights.</p>
+          <div class="project-links">
+            <a href="https://datalen-ai.vercel.app" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/amitmodanwal/DatalenAI" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
 
-      </ul>
-    </section> 
+        <div class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>Responsive personal portfolio built with HTML, CSS, JavaScript, Typed.js, and Particles.js.</p>
+          <div class="project-links">
+            <a href="https://portfolio-chi-eight-kz1sgg0267.vercel.app" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-external-link-alt"></i> Live Demo
+            </a>
+            <a href="https://github.com/amitmodanwal/PORTFOLIO" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
 
+        <div class="project-card">
+          <h3>Sales Dashboard</h3>
+          <p>Interactive sales analytics dashboard built using Tableau to visualize key business metrics.</p>
+          <div class="project-links">
+            <span class="project-tag">Tableau</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
-
-
+    <!-- achievements & certifications section -->
+    <section class="achievements-section" id="achievements">
+      <h2>ACHIEVEMENTS &amp; CERTIFICATIONS</h2>
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <h3><i class="fas fa-trophy"></i> Hackathons</h3>
+          <ul>
+            <li>Smart India Hackathon: Internal Round Qualified</li>
+            <li>Build With Bharat 2.0 (NIT Delhi): Semi-Finalist</li>
+            <li>INNOTECH'26: Grand Finale</li>
+          </ul>
+        </div>
+        <div class="achievement-card">
+          <h3><i class="fas fa-code"></i> LeetCode</h3>
+          <ul>
+            <li>50+ problems solved</li>
+          </ul>
+        </div>
+        <div class="achievement-card">
+          <h3><i class="fas fa-certificate"></i> Certifications</h3>
+          <ul>
+            <li>Python &mdash; CodeWithHarry</li>
+            <li>Data Analytics &mdash; CodeWithHarry</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <!-- contact section -->
-    <section class="contact-section" id="contact"> 
-        <h2>Contact Me</h2>
-        <p class="contact-subtitle">Have a project in mind or want to say hello? fill the form below .</p>
-        <form action="">
-            <div class="input-group"><input type="text" placeholder="Your Name" required /></div>
-            <div class="input-group"><input type="email" placeholder="Your Email" required /></div>
-            <div class="input-group"><textarea type = "text" placeholder="Your Message" row="5"required></textarea></div>
-            <button type="submit">Send Message</button>
-        </form>
-
-
-
+    <section class="contact-section" id="contact">
+      <h2>Contact Me</h2>
+      <p class="contact-subtitle">
+        Noida, Uttar Pradesh &bull; +91 9115242495 &bull; amitmodanwal503@gmail.com
+      </p>
+      <form action="mailto:amitmodanwal503@gmail.com" method="post" enctype="text/plain">
+        <div class="input-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="input-group">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="input-group">
+          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
     </section>
 
     <!-- footer section -->
     <footer class="footer">
-                <p> &copy;2025 All Rights Reserved | Design & Develop by 
-            <span class="brand">
-                amitmodanwal503@gmail.com
-            </span>
-        </p>
-        <div class="socials">
-            <a href="">
-                <i class="fab fa-facebook"></i>
-            </a>
-            <a href="">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="">
-                <i class="fab fa-x-twitter"></i>
-            </a>
-            <a href="">
-                <i class="fab fa-instagram"></i>
-            </a>
-        </div>
+      <p>
+        &copy; 2026 All Rights Reserved | Design &amp; Developed by
+        <span class="brand">Amit Modanwal</span>
+      </p>
+      <div class="socials">
+        <a href="https://github.com/amitmodanwal" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/amit-modanwal-1b08233a1" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="mailto:amitmodanwal503@gmail.com" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
     </footer>
 
     <script>
-        
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
 
-        const hamburger = document.getElementById("hamburger");
-        const navLinks = document.getElementById("nav-links");
+      hamburger.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+        hamburger.classList.toggle("active");
+      });
 
-        hamburger.addEventListener("click",()=>{
-            navLinks.classList.toggle("active");
-            hamburger.classList.toggle("active");
+      document.querySelectorAll("#nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("active");
+          hamburger.classList.remove("active");
         });
+      });
 
       var typed = new Typed("#typed", {
         strings: [
-          "Hi,I'm Amit Modanwal",
-          "I am a B.Tech Computer Science Student",
-          "Aspiring Software Developer and Data Analyst.",
+          "Hi, I'm Amit Modanwal",
+          "B.Tech (CSEDS) | Aspiring SDE",
+          "Python Backend, FastAPI & Data Analytics",
         ],
         typeSpeed: 80,
         backSpeed: 25,
         loop: true,
       });
+
       // ParticlesJS config
       particlesJS("particles-js", {
         particles: {
@@ -284,7 +291,7 @@
           events: {
             onhover: {
               enable: true,
-              mode: "grab", // cool interactive effect
+              mode: "grab",
             },
             onclick: {
               enable: true,
