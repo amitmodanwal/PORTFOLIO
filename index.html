@@ -5,29 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Amit Modanwal | Portfolio</title>
     <link rel="stylesheet" href="style.css" />
-    <!-- google font -->
+    <!-- Google Fonts: Inter & Space Grotesk -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Lobster&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <!-- particle js cdn -->
+    <!-- Particles.js & Typed.js -->
     <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <!-- typed js cdn -->
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <!-- font-awesome cdn -->
+    <!-- Font Awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
   </head>
   <body>
-    <!-- navbar section -->
+    <!-- Navbar -->
     <nav class="navbar">
-      <div class="logo">AMIT MODANWAL</div>
+      <a href="#intro" class="logo">AMIT MODANWAL</a>
 
-      <div class="hamburger" id="hamburger">
+      <div class="hamburger" id="hamburger" aria-label="Toggle navigation">
         <span></span>
         <span></span>
         <span></span>
@@ -39,49 +38,64 @@
         <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
 
-    <!-- intro section -->
+    <!-- Hero / Intro Section -->
     <section class="intro" id="intro">
       <div id="particles-js"></div>
       <div class="intro-content">
         <div class="intro-image">
-          <img src="amit.png" alt="Amit Modanwal profile image" />
+          <img src="amit.png" alt="Amit Modanwal" />
         </div>
         <div class="intro-text">
           <h1><span id="typed"></span></h1>
-          <p class="intro-subtitle">B.Tech (CSEDS) &bull; Aspiring SDE &bull; Noida, Uttar Pradesh</p>
+          <div class="hero-badges">
+            <span class="badge">B.Tech (CSEDS)</span>
+            <span class="badge">Aspiring SDE</span>
+            <span class="badge">Noida, UP</span>
+          </div>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="https://github.com/amitmodanwal" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/amit-modanwal-1b08233a1" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="fab fa-linkedin-in"></i> LinkedIn
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- about section -->
-    <section id="about" class="about-section">
-      <h1>About Me</h1>
-      <p>
-        B.Tech CSEDS student with a strong foundation in C++ and Data Structures
-        &amp; Algorithms, currently building skills in Python backend development,
-        FastAPI, REST APIs, and PostgreSQL. Interested in software engineering,
-        problem-solving, and developing real-world applications.
-      </p>
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-card">
+        <p>
+          B.Tech CSEDS student with a strong foundation in <strong>C++</strong> and
+          <strong>Data Structures &amp; Algorithms</strong>, currently building skills in
+          <strong>Python backend development</strong>, <strong>FastAPI</strong>,
+          <strong>REST APIs</strong>, and <strong>PostgreSQL</strong>. Interested in
+          software engineering, problem-solving, and developing real-world applications.
+        </p>
+      </div>
     </section>
 
-    <!-- skills section -->
-    <section class="skills-section" id="skills">
-      <h2>SKILLS</h2>
-      <div class="skills-categories">
-        <div class="skill-group">
-          <h3>Languages</h3>
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3><i class="fas fa-code"></i> Languages</h3>
           <ul class="skills-list">
             <li>C</li>
             <li>C++ (DSA)</li>
             <li>Python</li>
           </ul>
         </div>
-        <div class="skill-group">
-          <h3>Backend</h3>
+        <div class="skill-card">
+          <h3><i class="fas fa-server"></i> Backend</h3>
           <ul class="skills-list">
             <li>Python</li>
             <li>REST API</li>
@@ -90,8 +104,8 @@
             <li>Web Development</li>
           </ul>
         </div>
-        <div class="skill-group">
-          <h3>Data Analytics</h3>
+        <div class="skill-card">
+          <h3><i class="fas fa-chart-line"></i> Data Analytics</h3>
           <ul class="skills-list">
             <li>MS Excel</li>
             <li>MySQL</li>
@@ -102,32 +116,32 @@
       </div>
     </section>
 
-    <!-- education section -->
-    <section class="education" id="education">
-      <h1>Education</h1>
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <h2 class="section-title">Education</h2>
       <div class="timeline">
         <div class="timeline_item">
-          <h2>B.Tech (CSEDS) &mdash; JSS Academy of Technical Education, Noida</h2>
-          <span>1st Year &bull; SGPA: 8.3</span>
+          <h3>B.Tech (CSEDS) &mdash; JSS Academy of Technical Education, Noida</h3>
+          <span class="timeline-meta">1st Year &bull; SGPA: 8.3</span>
         </div>
         <div class="timeline_item">
-          <h2>Class XII (CBSE)</h2>
-          <span>2024 &bull; 80.6%</span>
+          <h3>Class XII (CBSE)</h3>
+          <span class="timeline-meta">2024 &bull; 80.6%</span>
         </div>
         <div class="timeline_item">
-          <h2>Class X (CBSE)</h2>
-          <span>2022 &bull; 80.4%</span>
+          <h3>Class X (CBSE)</h3>
+          <span class="timeline-meta">2022 &bull; 80.4%</span>
         </div>
       </div>
     </section>
 
-    <!-- projects section -->
-    <section class="projects-section" id="projects">
-      <h2>PROJECTS</h2>
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <h2 class="section-title">Projects</h2>
       <div class="projects-grid">
         <div class="project-card">
           <h3>DataLens AI &mdash; AI Data Analysis Platform</h3>
-          <p>AI-powered data analysis platform for exploring datasets and generating insights.</p>
+          <p>AI-powered data analysis platform for exploring datasets and generating actionable insights.</p>
           <div class="project-links">
             <a href="https://datalen-ai.vercel.app" target="_blank" rel="noopener noreferrer">
               <i class="fas fa-external-link-alt"></i> Live Demo
@@ -161,9 +175,9 @@
       </div>
     </section>
 
-    <!-- achievements & certifications section -->
-    <section class="achievements-section" id="achievements">
-      <h2>ACHIEVEMENTS &amp; CERTIFICATIONS</h2>
+    <!-- Achievements & Certifications Section -->
+    <section class="section" id="achievements">
+      <h2 class="section-title">Achievements &amp; Certifications</h2>
       <div class="achievements-grid">
         <div class="achievement-card">
           <h3><i class="fas fa-trophy"></i> Hackathons</h3>
@@ -174,7 +188,7 @@
           </ul>
         </div>
         <div class="achievement-card">
-          <h3><i class="fas fa-code"></i> LeetCode</h3>
+          <h3><i class="fas fa-laptop-code"></i> LeetCode</h3>
           <ul>
             <li>50+ problems solved</li>
           </ul>
@@ -189,31 +203,10 @@
       </div>
     </section>
 
-    <!-- contact section -->
-    <section class="contact-section" id="contact">
-      <h2>Contact Me</h2>
-      <p class="contact-subtitle">
-        Noida, Uttar Pradesh &bull; +91 9115242495 &bull; amitmodanwal503@gmail.com
-      </p>
-      <form action="mailto:amitmodanwal503@gmail.com" method="post" enctype="text/plain">
-        <div class="input-group">
-          <input type="text" name="name" placeholder="Your Name" required />
-        </div>
-        <div class="input-group">
-          <input type="email" name="email" placeholder="Your Email" required />
-        </div>
-        <div class="input-group">
-          <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-        </div>
-        <button type="submit">Send Message</button>
-      </form>
-    </section>
-
-    <!-- footer section -->
+    <!-- Footer -->
     <footer class="footer">
-      <p>
-        &copy; 2026 All Rights Reserved | Design &amp; Developed by
-        <span class="brand">Amit Modanwal</span>
+      <p class="footer-contact">
+        Noida, Uttar Pradesh &bull; +91 9115242495 &bull; amitmodanwal503@gmail.com
       </p>
       <div class="socials">
         <a href="https://github.com/amitmodanwal" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -226,6 +219,9 @@
           <i class="fas fa-envelope"></i>
         </a>
       </div>
+      <p class="footer-copy">
+        &copy; 2026 <span class="brand">Amit Modanwal</span>. All Rights Reserved.
+      </p>
     </footer>
 
     <script>
@@ -250,66 +246,45 @@
           "B.Tech (CSEDS) | Aspiring SDE",
           "Python Backend, FastAPI & Data Analytics",
         ],
-        typeSpeed: 80,
+        typeSpeed: 70,
         backSpeed: 25,
         loop: true,
       });
 
-      // ParticlesJS config
       particlesJS("particles-js", {
         particles: {
-          number: { value: 150 },
+          number: { value: 90 },
           color: {
-            value: ["#4ea8de", "#ff4c60", "#3deabf", "#c084fc", "#facc15"],
+            value: ["#38bdf8", "#818cf8", "#34d399", "#f472b6"],
           },
           shape: { type: "circle" },
           opacity: {
-            value: 0.8,
+            value: 0.6,
             random: true,
-            anim: {
-              enable: true,
-              speed: 20,
-              opacity_min: 0.3,
-              sync: false,
-            },
           },
           size: { value: 3 },
           line_linked: {
             enable: true,
-            distance: 130,
-            color: "#ffffff",
-            opacity: 0.4,
+            distance: 140,
+            color: "#94a3b8",
+            opacity: 0.25,
             width: 1,
           },
           move: {
             enable: true,
-            speed: 8,
+            speed: 3,
           },
         },
         interactivity: {
           detect_on: "canvas",
           events: {
-            onhover: {
-              enable: true,
-              mode: "grab",
-            },
-            onclick: {
-              enable: true,
-              mode: "repulse",
-            },
+            onhover: { enable: true, mode: "grab" },
+            onclick: { enable: true, mode: "repulse" },
             resize: true,
           },
           modes: {
-            grab: {
-              distance: 200,
-              line_linked: {
-                opacity: 0.4,
-              },
-            },
-            repulse: {
-              distance: 100,
-              duration: 0.4,
-            },
+            grab: { distance: 180, line_linked: { opacity: 0.4 } },
+            repulse: { distance: 100, duration: 0.4 },
           },
         },
         retina_detect: true,
